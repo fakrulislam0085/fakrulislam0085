@@ -120,7 +120,6 @@ Analyzed machine operational reports, validated monotonic sequences, filtered co
 - 📧 Email: [fakrul.islam@studenti.polito.it](mailto:fakrul.islam@studenti.polito.it)  
 - 💼 [LinkedIn](https://www.linkedin.com/in/fakrul-islam-08/)  
 - 🧑‍💻 [GitHub](https://github.com/fakrulislam0085)  
-- 🌐 [Portfolio](https://arif-portfolio.lovable.app/)
 
 ---
 
