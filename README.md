@@ -2,7 +2,6 @@
 
 🎓 **Computer Engineering Student** at [Politecnico di Torino](https://www.polito.it)  
 💡 Aspiring **Backend Developer** & active member of [CPPoliTO](https://github.com/CPPoliTO)  
-🚀 On a mission to **crack GSoC 2026** and contribute to impactful open-source projects.  
 🌐 **Portfolio:** Not Built yet!
 
 ---
