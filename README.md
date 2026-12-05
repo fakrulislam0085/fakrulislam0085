@@ -18,6 +18,16 @@ From Bangladesh, based in Turin. I learned to code at 21, and since then I've sh
 
 ---
 
+## Open source
+
+| Tool | What it does |
+|---|---|
+| **[Hackathon Red Team](https://github.com/fakrulislam0085/hackathon-red-team)** | A Claude Code plugin: a red team of AI agents that attacks your hackathon idea, build and submission the way the jury will, before the jury does. The one my team uses. |
+
+Install any of my plugins: `/plugin marketplace add fakrulislam0085/claude-plugins` ([catalogue](https://github.com/fakrulislam0085/claude-plugins))
+
+---
+
 ## Hackathons
 
 | Event | What we built | Result |
