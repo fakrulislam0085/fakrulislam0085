@@ -2,7 +2,7 @@
 
 **Founder of [PoliPrep](https://poliprep.com) · Computer Engineering @ [Politecnico di Torino](https://www.polito.it) · I build AI products, agents and computer-vision apps**
 
-From Bangladesh, based in Turin. I learned to code at 21, and since then I've shipped real products with real users, won hackathon prizes with my team, and built my own AI agents to run the work. Next: robotics and physical AI.
+From Bangladesh, based in Turin. I learned to code at 21, and since then I've shipped real products with real users, won hackathon prizes with my team, and built my own AI agents to run the work.
 
 ---
 
@@ -11,9 +11,9 @@ From Bangladesh, based in Turin. I learned to code at 21, and since then I've sh
 | Project | What it is |
 |---|---|
 | **[PoliPrep](https://poliprep.com)** | My company. Cohort courses for Italian university admission tests (CEnT-S, TOLC-I, ARCHED): live classes, recorded lessons, full mock exams. Live since October 2026. |
-| **[TILPrep](https://tilprep.com)** | PoliPrep's first version: a prep platform for PoliTO's TIL test. **1,000+ users in its first 3 months** and our first revenue. It now lives on as PoliPrep's TIL-I course. |
+| **[TILPrep](https://tilprep.com)** | A prep platform for PoliTO's TIL test. **1,000+ users in its first 3 months.** |
 | **[Punto Frame Studio](https://puntoframe.studio)** | My web studio for small businesses in Turin: sites designed with AI tools, finished by hand. Built sites for local restaurants such as [Bangla Food](https://banglafood.store) and [Bismillah Ristorante](https://bismillahristorante.it). |
-| **[Life At PoliTO](https://lifeatpolito.com)** | A student community I started in 2025: [@lifeatpolito](https://www.instagram.com/lifeatpolito/) (12k+ followers), the website and the CampusXcaffè newsletter. |
+| **[Life At PoliTO](https://lifeatpolito.com)** | A student community I started in 2025: [@lifeatpolito](https://www.instagram.com/lifeatpolito/) (12k+ followers), the website and the [CampusXcaffè](https://campusxcaffe.substack.com) newsletter. |
 | **My AI Army** *(private)* | My own Claude Code agents, one plugin per business: course operations, content, sales pitches, research, and **Jarvis**, my personal chief of staff. |
 
 ---
@@ -24,8 +24,8 @@ From Bangladesh, based in Turin. I learned to code at 21, and since then I've sh
 |---|---|---|
 | GDG Torino AGENTHON, Nov 2026 | **[Jarvis – your company brain](https://github.com/fakrulislam0085/GDG-Torino-AGENTHON-Jarvis)**: an AI agent that speaks first, cites its sources and asks before it acts | 🥈 **2nd place** |
 | Google Italy Hackathon, Milan, Nov 2025 | Data-centre hardware challenge | 🏆 **Champion Team** |
-| CaLLMe Champ: AI in Small Spaces, Dec 2026 | **[SafePlate](https://github.com/fakrulislam0085/CaLLMe-Champ-SafePlate)**: a mealtime companion that runs fully on a laptop. YOLO11 pose + detection on the Intel GPU (OpenVINO) and a small local vision-language model; no data leaves the device | |
-| Reply AI Student Tech Clash, Nov 2026 | **[Matteo](https://github.com/fakrulislam0085/Reply-Hackathon-Matteo)**: an AI course assistant for students and professors | |
+| CaLLMe Champ: AI in Small Spaces, Dec 2026 | **[SafePlate](https://github.com/fakrulislam0085/CaLLMe-Champ-SafePlate)**: a mealtime companion that runs fully on a laptop. YOLO11 pose + detection on the Intel GPU (OpenVINO) and a small local vision-language model; no data leaves the device | Did not place |
+| Reply AI Student Tech Clash, Nov 2026 | **[Matteo](https://github.com/fakrulislam0085/Reply-Hackathon-Matteo)**: an AI course assistant for students and professors | Did not place |
 | ASTRA Hack (IBEC 27), Nov 2026 | **ASTRA CORONA**: 8 relays in two crossed rings linking both sides of the Moon | |
 
 The 2026 events were built with my team, **Token Mafia**, from Politecnico di Torino.
@@ -35,7 +35,9 @@ I also organised a vibe-coding hackathon at PoliTO as **Lovable Campus Leader** 
 
 ## What I build with
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Lovable](https://img.shields.io/badge/Lovable-FF4F8B?style=flat-square) ![YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=flat-square) ![OpenVINO](https://img.shields.io/badge/OpenVINO-0071C5?style=flat-square&logo=intel&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=flat-square) ![OpenVINO](https://img.shields.io/badge/OpenVINO-0071C5?style=flat-square&logo=intel&logoColor=white)
+
+**AI tools:** ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square) ![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white) ![Lovable](https://img.shields.io/badge/Lovable-FF4F8B?style=flat-square)
 
 - **AI agents:** multi-agent workflows, tools, memory and guardrails (Claude Code plugins, Jarvis)
 - **Computer vision on the edge:** pose and object detection running locally, small vision-language models
