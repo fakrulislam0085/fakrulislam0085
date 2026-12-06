@@ -41,9 +41,9 @@ All of them in one place: [fakrulislam0085/claude-plugins](https://github.com/fa
 - **[SafePlate](https://github.com/fakrulislam0085/CaLLMe-Champ-SafePlate)** (CaLLMe Champ, Dec 2026): a mealtime companion that runs fully on a laptop. YOLO11 pose and detection on the Intel GPU (OpenVINO) plus a small local vision-language model; no data leaves the device. 140 tests.
 - **[Matteo](https://github.com/fakrulislam0085/Reply-Hackathon-Matteo)** (Reply AI Student Tech Clash, Nov 2026): an AI course assistant students learn from by teaching it, with a guardrail in code that stops it from giving answers.
 - **ASTRA CORONA** (ASTRA Hack, Nov 2026): 8 relays in two crossed rings linking both sides of the Moon.
-- Also took part in the **Lovable hackathon** in Milan and an **n8n automation hackathon** (2025).
+- Also took part in (2025): **IBEC** by BEST Torino at PoliTO, a one-day AI-strategy case where we acted as consultants, picked an industry and proposed high-impact AI use cases · the **Lovable hackathon** in Milan · an **n8n automation hackathon**.
 
-Built with my team, **Token Mafia**, from Politecnico di Torino.
+The 2026 projects were built with my team, **Token Mafia**, from Politecnico di Torino.
 
 ---
 
