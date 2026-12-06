@@ -33,7 +33,7 @@ All of them in one place: [fakrulislam0085/claude-plugins](https://github.com/fa
 ## Achievements
 
 - 🥈 **2nd place, GDG Torino AGENTHON** (Nov 2026): **[Jarvis – your company brain](https://github.com/fakrulislam0085/GDG-Torino-AGENTHON-Jarvis)**, an AI agent that speaks first, cites its sources and asks before it acts. Python, Streamlit, Gemini on Vertex AI, ElevenLabs voice agents, Twilio calls, 87 tests.
-- 🏆 **Champion Team, Google Italy Hackathon**, Milan (Nov 2025): data-centre hardware challenge.
+- 🏆 **[1st place, Google Hardwire Datacenter Hackathon 2025](https://www.linkedin.com/posts/fakrul-islam-arif_googlehackathon-datacenter-hardwareengineering-ugcPost-7393981127201320960-v8bd/)**, organised by Google in Milan (Nov 2025): a data-centre hardware challenge, my first hardware hackathon.
 - 🎤 **[Lovable Campus Leader](https://www.linkedin.com/posts/fakrul-islam-arif_i-just-became-a-lovable-campus-leader-at-share-7445123482755039233-Ou4Q/)** (2026): organised a vibe-coding hackathon at PoliTO. 90 registered, 56 builders in the room.
 
 ## Hackathon projects
