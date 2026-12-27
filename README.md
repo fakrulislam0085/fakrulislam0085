@@ -14,7 +14,7 @@ I learned to code at 21, and I build the way software is now built: I design the
 
 | Project | What it is | So far |
 |---|---|---|
-| **[PoliPrep](https://poliprep.com)** | A **full-stack, production-ready learning platform** for Italian university admission tests (CEnT-S, TOLC-I, ARCHED). Paid cohort courses with live classes, a **timed exam engine** that mirrors the real CISIA test (section timers, autosave, negative scoring, math rendering), student dashboards, a role-based **admin panel** with a question bank and JSON import, **Stripe** checkout, bilingual EN/IT, SEO with structured data. I run it with 2 teachers. I built it with AI coding agents that follow the engineering rules I set: written agent guidelines, automated tests, database security policies and code-size limits.<br>*Built with: TypeScript, React, TanStack Start (SSR), Supabase (Postgres, auth, row-level security, storage), Stripe, Cloudflare Workers, PostHog, Tailwind, Vitest. ~900 React components.* | **200+ students** |
+| **[PoliPrep](https://poliprep.com)** | A **full-stack, production-ready learning platform** for Italian university admission tests (CEnT-S, TOLC-I, ARCHED). Paid cohort courses with live classes, a **timed exam engine** that mirrors the real CISIA test (section timers, autosave, negative scoring, math rendering), student dashboards, a role-based **admin panel** with a question bank and JSON import, **Stripe** checkout, bilingual EN/IT, SEO with structured data. I run it with 3 tutors and a media manager. I built it with AI coding agents that follow the engineering rules I set: written agent guidelines, automated tests, database security policies and code-size limits.<br>*Built with: TypeScript, React, TanStack Start (SSR), Supabase (Postgres, auth, row-level security, storage), Stripe, Cloudflare Workers, PostHog, Tailwind, Vitest. ~900 React components.* | **200+ students** |
 | **[TILPrep](https://tilprep.com)** | A practice-test platform for PoliTO's TIL admission test, with paid plans. Co-founded with a partner. | **1,200+ users** |
 | **[Life At PoliTO](https://lifeatpolito.com)** | The student community I started in 2025: [@lifeatpolito](https://www.instagram.com/lifeatpolito/), the website, events and the [CampusXcaffè](https://campusxcaffe.substack.com) newsletter. I lead a team of 5. | **13,000+ followers** |
 | **[Punto Frame Studio](https://puntoframe.studio)** | Websites for small businesses in Turin, such as [Bangla Food](https://banglafood.store) and [Bismillah Ristorante](https://bismillahristorante.it). | Live client sites |
@@ -38,7 +38,7 @@ I run my work with my own system of AI agents, built as Claude Code plugins: one
 ## Leading people
 
 - **Life At PoliTO:** I lead a team of 5 students who run the page, the newsletter and the events.
-- **PoliPrep:** I work with 2 teachers on the courses.
+- **PoliPrep:** I run it with 3 tutors and a media manager.
 - **[Token Mafia](https://github.com/fakrulislam0085/GDG-Torino-AGENTHON-Jarvis):** the hackathon team I started at PoliTO. 2nd place at GDG Torino AGENTHON 2026.
 - **[Lovable Campus Leader](https://www.linkedin.com/posts/fakrul-islam-arif_i-just-became-a-lovable-campus-leader-at-share-7445123482755039233-Ou4Q/)** (2026): I organised a hackathon at PoliTO. 90 registered, 56 builders in the room.
 
