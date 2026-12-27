@@ -1,5 +1,7 @@
 # Hi, I'm Fakhrul Islam (Arif)
 
+**🌐 My website: [fakhrul.me](https://fakhrul.me)**
+
 **Computer Engineering student @ [Politecnico di Torino](https://www.polito.it) · AI-native builder · I ship production apps, AI agents and computer-vision systems by directing AI coding agents, and I lead the teams behind them.**
 
 I learned to code at 21, and I build the way software is now built: I design the product, set the rules, and direct AI coding agents (Claude Code, Codex, Lovable) to write, test and ship it. That's how I built PoliPrep, co-founded TILPrep (1,200+ users), grew a student community to 13,000+ followers, and started my own hackathon team.
@@ -76,6 +78,6 @@ Coursework from my degree and my problem-solving practice:
 
 ## Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fakrul-islam-arif/) [![Instagram](https://img.shields.io/badge/@fakhrul.builds-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/fakhrul.builds/) [![YouTube](https://img.shields.io/badge/@fakhrul.builds-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@fakhrul.builds) [![Email](https://img.shields.io/badge/Email-fakrul.islam%40studenti.polito.it-555?style=flat-square&logo=gmail&logoColor=white)](mailto:fakrul.islam@studenti.polito.it)
+[![Website](https://img.shields.io/badge/fakhrul.me-FF5B1F?style=flat-square&logo=googlechrome&logoColor=white)](https://fakhrul.me) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fakrul-islam-arif/) [![Instagram](https://img.shields.io/badge/@fakhrul.builds-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/fakhrul.builds/) [![YouTube](https://img.shields.io/badge/@fakhrul.builds-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@fakhrul.builds) [![Email](https://img.shields.io/badge/Email-fakrul.islam%40studenti.polito.it-555?style=flat-square&logo=gmail&logoColor=white)](mailto:fakrul.islam@studenti.polito.it)
 
 I share the whole journey, wins and failures, as **@fakhrul.builds**.
